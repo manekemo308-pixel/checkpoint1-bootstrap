@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LES DELICES</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">les delices</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">a propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+<section class="heros">
+    <div>
+        <h1>L'art de savourer, le plaisir de partager</h1>
+        <p>
+            Des saveurs authentiques, des reccettes genereuses, et une passion pour la bonne cuisine
+        </p>
+        <button type="button" class="btn-solid theme-danger">Réserver une table</button>
+    </div>
+</section>
+    <section>
+        <h3>à propos de nous</h3>
+        <p>Chez Les Délices, nous croyons que chaque repas est une occasion de
+            partager un moment de bonheur. Nous mettons à l'honneur une cuisine
+            savoureuse, généreuse et préparée avec soin, en privilégiant la qualité
+            des ingrédients et le goût authentique.</p>
+
+            <p>Notre objectif est simple : vous offrir une expérience culinaire
+            agréable, dans une ambiance conviviale, où chaque bouchée vous donne
+            envie de revenir.</p>
+            <h2>Nos engagements</h2>
+            <ul>
+                <li>Des ingrédients soigneusement sélectionnés.</li>
+                <li>Des plats préparés avec passion.</li>
+                <li>Un accueil chaleureux et convivial.</li>
+                <li>Une expérience gourmande à chaque visite.</li>
+            </ul>
+    </section>
+    <section>
+        <div class="carte">
+            <section class="card" style="max-width: 320px">
+  <img src="assets/Mafé au Boeuf.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Mafé au boeuf: 2500F</h4>
+    <p class="card-text">- Contenu : Viande de bœuf, pâte d'arachide, tomate, carotte, pommes de terre et épices.
+- Description : Viande tendre accompagnée d'une sauce onctueuse à l'arachide et de riz..</p>
+    <a href="#" class="btn-solid theme-primary">Passer votre commande</a>
+  </div>
+</section>
+<section class="card" style="max-width: 320px">
+  <img src="assets/Shawarma au Poulet.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Shawarma au Poulet: 2000F</h4>
+    <p class="card-text">- Contenu : Poulet mariné, pain, salade, tomate, oignon et sauce blanche.
+- Description : Sandwich garni de poulet grillé et de légumes frais.</p>
+    <a href="#" class="btn-solid theme-primary">Paaser votre commande</a>
+  </div>
+</section>
+<section class="card" style="max-width: 320px">
+  <img src="assets/Crevettes Sautées.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Crevettes Sautées: 3000F</h4>
+    <p class="card-text">- Contenu : Crevettes, ail, citron, persil, beurre et épices.
+- Accompagnement : Riz ou légumes sautés.
+- Description : Crevettes légèrement grillées et parfumées aux herbes.</p>
+    <a href="#" class="btn-solid theme-primary">Passer votre commande</a>
+  </div>
+</section>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2>Contact</h2>
+    
+    <form class="contact-form" action="#" method="post">
+      <div class="form-group">
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Envoyer</button>
+    </form>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+  <p class="copyright">
+    © 2026 <strong>Les délices</strong>. Tous droits réservés.
+  </p>
+  
+    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      
+    </a>
+
+    <p>Toute reproduction du contenu sans autorisation
+    préalable est interdite.
+  </p>
+  
+  <div class="social-links" aria-label="Réseaux sociaux">
+  <a href="mentions-legales.html">Mentions légales</a>
+  <a href="confidentialite.html">Confidentialité</a>
+   
+  <div class="footer-socials" aria-label="Réseaux sociaux">
+      <!-- LinkedIn -->
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+        </svg>
+      </a>
+
+      <!-- X / Twitter -->
+      <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+        </svg>
+      </a>
+      </div>
+</footer>
+
+    
+</body>
+</html>

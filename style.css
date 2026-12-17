@@ -1,0 +1,55 @@
+.heros{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-image: url(assets/WhatsApp\ Image\ 2026-12-13\ at\ 11.41.15.jpeg);
+    background-size: cover;
+    background-repeat: no no-repeat;
+}
+h3{
+    text-align: center;
+}
+.carte{
+    display: flex;
+    justify-content: space-around;
+}
+.contact-section{
+    padding: 60px 20px;
+}
+h2{
+    text-align: center;
+}
+.contact-container{
+    max-width: 600px;
+    margin: 0 auto;
+    padding:32px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px ;
+}
+.footer{
+    text-align: center;
+    background-color: blueviolet;
+    padding: 20px 24px;
+    border-top: 1px;
+}
+.footer-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flexbox;
+    justify-content: space-between;
+    gap: 16px;
+}
+.copyright{
+    margin: 0;
+    font-size: 0,92rem;
+    color: whitesmoke;
+}
+.copyright strong{
+    font-weight: 600;
+}
+.fooeter-socials a:hover{
+    display: inline-flex;
+    border-radius: 50;
+}
